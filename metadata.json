@@ -1,0 +1,6 @@
+{
+  "name": "Alder & Arch Design-Build",
+  "description": "Full-service residential remodeling, kitchen and bath renovation, and interior design studio serving Austin, TX and surrounding communities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
